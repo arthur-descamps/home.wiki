@@ -14,10 +14,7 @@ The goal of that wiki is to list how to and guides plus link them to other conte
 == Linux ==
 * List files present in a directory and show their permissions <code>ls -l</code>
 * Change owners of a file 
-```bash 
-sudo chown [new_owner_user_name]:[new_owner_group_name] [file_you_want_to_change_the_owner]
-```
-
+   sudo chown [new_owner_user_name]:[new_owner_group_name] [file_you_want_to_change_the_owner]
 
 Exemple : 
 <blockquote> <code>sudo chown chronograf:chronograf chronograf-v1.db</code> </blockquote>
